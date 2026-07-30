@@ -1,0 +1,131 @@
+* {
+  margin: 0%;
+  padding: 0%;
+  box-sizing: border-box;
+}
+#title {
+  background-image: url(../img/back.jpeg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  text-align: center;
+  align-items: center;
+  height: 40vh;
+  align-content: center;
+}
+
+.hover-opacity-100:hover {
+  opacity: 1 !important;
+}
+
+.hover-white:hover {
+  color: #fff !important;
+}
+
+.tracking-wide {
+  letter-spacing: 1px;
+}
+
+.tracking-wide {
+  letter-spacing: 1.5px;
+}
+
+.hover-lift {
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.hover-lift:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15) !important;
+}
+
+.profile-img-wrapper {
+  transform: rotate(3deg);
+  transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.profile-img-wrapper:hover {
+  transform: rotate(0deg) scale(1.02);
+}
+
+.service-card {
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 1rem 3rem rgba(0, 0, 0, 0.175) !important;
+}
+
+.tracking-wide {
+  letter-spacing: 1.5px;
+}
+
+.hover-lift {
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+  border: 1px solid transparent;
+}
+
+.hover-lift:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 1rem 3rem rgba(0, 0, 0, 0.15) !important;
+  border-color: var(--bs-primary);
+}
+
+.tracking-wide {
+  letter-spacing: 1.5px;
+}
+
+.hover-lift {
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.hover-lift:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 1rem 3rem rgba(0, 0, 0, 0.15) !important;
+}
+
+.skill-tag {
+  transition: all 0.2s ease;
+  cursor: default;
+}
+
+.skill-tag:hover {
+  background-color: var(--bs-primary) !important;
+  color: white !important;
+  border-color: var(--bs-primary) !important;
+  transform: scale(1.05);
+}
+
+.tracking-wide {
+  letter-spacing: 1px;
+}
+
+.timeline-dot {
+  transition:
+    background-color 0.3s ease,
+    transform 0.3s ease;
+}
+
+.timeline-card {
+  transition:
+    box-shadow 0.3s ease,
+    transform 0.3s ease;
+}
+
+.hover-timeline-item:hover .timeline-dot {
+  background-color: var(--bs-primary) !important;
+  transform: translateX(-50%) scale(1.2) !important;
+}
+
+.hover-timeline-item:hover .timeline-card {
+  box-shadow: 0 1rem 3rem rgba(0, 0, 0, 0.1) !important;
+  transform: translateY(-3px);
+}
